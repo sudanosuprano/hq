@@ -55,6 +55,15 @@ a.tile:focus-visible,.mode:focus-visible{outline:3px solid var(--g);outline-offs
 .soon .ic{background:var(--pu)}
 h3.sub{font-family:Cinzel,serif;font-size:20px;margin:34px 0 14px;color:var(--gt);letter-spacing:.04em}
 .note{color:var(--mut);font-size:16px;font-style:italic;margin-top:22px}
+.goals{margin:6px 0 34px}
+.gk{font-family:Cinzel,serif;font-weight:700;letter-spacing:.14em;text-transform:uppercase;font-size:13px;color:var(--gt);margin:0 0 12px;text-align:center}
+.gg{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.goal{position:relative;display:flex;gap:22px;align-items:center;padding:26px 30px;color:#F3E3C3;border:1px solid #D4AF37;outline:1px solid rgba(232,199,102,.45);outline-offset:-7px;background:#6E0F22 radial-gradient(ellipse at 30% 0%,#9A1630 0%,#6E0F22 55%,#4A0816 100%)}
+.goal b{display:block;font-family:Cinzel,serif;font-weight:900;font-size:clamp(28px,3.4vw,46px);letter-spacing:.04em;color:#E8C766;line-height:1.05}
+.goal span{display:block;font-style:italic;font-size:19px;color:#F0D9B5;margin-top:6px}
+.gn{position:absolute;top:10px;right:16px;font-family:Cinzel,serif;font-weight:700;color:rgba(232,199,102,.55);font-size:15px;letter-spacing:.1em}
+.gi{flex:none;width:72px;height:46px}
+@media(max-width:700px){.gg{grid-template-columns:minmax(0,1fr)}.goal{padding:20px}}
 @media (prefers-reduced-motion:reduce){.tile{transition:none}}
 @media(max-width:900px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:600px){.grid{grid-template-columns:minmax(0,1fr)}.tile.wide{grid-column:auto}.clocks{width:100%;display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}.clk{min-width:0}.clk b{font-size:24px}.tile{padding:18px 16px}.rule{display:none}}
@@ -73,6 +82,15 @@ h3.sub{font-family:Cinzel,serif;font-size:20px;margin:34px 0 14px;color:var(--gt
 </div></header>
 
 <main class="band"><div class="wrap">
+ <section class="goals" aria-label="The only two goals right now">
+  <p class="gk">Right now, only two things matter</p>
+  <div class="gg">
+   <div class="goal"><span class="gn">I</span><svg class="gi" viewBox="0 0 64 40" aria-hidden="true"><path d="M4 34 L18 26 L28 30 L42 14 L52 18 L60 6" fill="none" stroke="#E8C766" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><path d="M52 6h8v8" fill="none" stroke="#E8C766" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    <div><b>Become profitable</b><span>Three green months in a row, following the plan.</span></div></div>
+   <div class="goal"><span class="gn">II</span><svg class="gi" viewBox="0 0 64 40" aria-hidden="true"><rect x="2" y="12" width="60" height="16" rx="2" fill="#5B2A86" stroke="#E8C766" stroke-width="1.5"/><rect x="40" y="12" width="12" height="16" fill="#111"/><rect x="43" y="12" width="2" height="16" fill="#F3E3C3"/><rect x="47" y="12" width="2" height="16" fill="#F3E3C3"/></svg>
+    <div><b>Purple belt</b><span>On the mat every week. Log every session.</span></div></div>
+  </div>
+ </section>
  <div class="bar"><h2>Your apps</h2><span class="rule" aria-hidden="true"><i></i></span><button class="mode" id="mode" type="button" aria-label="Switch theme">☾</button></div>
  <div class="grid">
   <a class="tile wide" href="https://claude.ai/artifact/7jEBKZiFJE82ASfFcKrFFA">
