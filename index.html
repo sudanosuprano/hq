@@ -17,6 +17,8 @@
    LAYOUT velvet band with wordmark + clocks; plaques in a 3-column grid, 2 at 720px, 1 on a phone */
 :root{color-scheme:light dark;--bg:light-dark(#F5ECDD,#160812);--ink:light-dark(#3A0A16,#F3E3C3);--mut:light-dark(#7A4A3E,#C9B49A);--card:light-dark(#FFF8EC,#25101C);--line:light-dark(#D9BF8A,#4A1A2C);--g:#D4AF37;--gt:light-dark(#8A6410,#E8C766);--r:#B3122E;--v:#6E0F22;--pu:light-dark(#4B1E78,#3A1452)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+/* The button sets data-mode; it wins over the data-theme that claude.ai sets on the page */
+:root[data-mode=light]{color-scheme:light}:root[data-mode=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--bg);color:var(--ink);font:500 18px/1.5 "Cormorant Garamond",Georgia,serif;overflow-x:clip}
 .band{padding:clamp(24px,4vw,48px) max(5vw,16px)}
